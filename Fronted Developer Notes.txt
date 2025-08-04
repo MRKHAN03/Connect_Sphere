@@ -1,0 +1,37 @@
+Fronted Developer Note
+
+Installations setup in a virtual environment :
+!pip install torch_geometric torch_scatter torch_sparse torch_cluster torch_spline_conv
+!pip install sentence-transformers scikit-learn pandas matplotlib network
+
+Input Guide (Must be present in the frontend input ):
+
+
+# Example user selections from frontend
+profession = "Designer"
+location = "Bangalore"
+availability = "Open to collaboration and mentorship"
+events = "Attending design meetups and hackathons"
+tools = "Figma, Notion, Webflow"
+interests = "UX, Product Thinking"
+goal = "Networking and building side projects"
+hobby = "Enjoys coffee chats on design psychology"
+
+# Final string passed to model
+user_input_text = f"{profession} | {location} | {availability} | {events} | {tools} | {interests} | {goal} | {hobby}"
+
+
+Output Schema 
+{
+  "profession": "string",
+  "location": "string",
+  "availability": "string",
+  "events": "string",
+  "tools": "string",
+  "interests": "string",
+  "goal": "string",
+  "hobby": "string"
+}
+
+
+This user_input_text is what your backend passes into the recommend() function as part of the new_user_texts list.
